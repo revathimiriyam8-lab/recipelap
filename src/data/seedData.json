@@ -1,0 +1,643 @@
+{
+  "version": 1,
+  "customCategories": ["Weeknight Quick", "Mediterranean"],
+  "nutritionTargets": {
+    "calories": 2100,
+    "protein": 115,
+    "carbs": 230,
+    "fat": 70
+  },
+  "ingredients": [
+    {
+      "id": "ing-chicken-thighs",
+      "name": "Bone-in Chicken Thighs",
+      "category": "Meat & Seafood",
+      "defaultUnit": "g",
+      "pantryQuantity": 900,
+      "lowStockThreshold": 400,
+      "substitutions": ["Chicken Breast", "Turkey Cutlets"],
+      "gramsPerDefaultUnit": 1,
+      "nutritionPer100g": { "calories": 211, "protein": 19.7, "carbs": 0, "fat": 14.3 }
+    },
+    {
+      "id": "ing-baby-potatoes",
+      "name": "Baby Yukon Potatoes",
+      "category": "Produce",
+      "defaultUnit": "g",
+      "pantryQuantity": 1200,
+      "lowStockThreshold": 500,
+      "substitutions": ["Sweet Potatoes", "Parsnips"],
+      "gramsPerDefaultUnit": 1,
+      "nutritionPer100g": { "calories": 77, "protein": 2.0, "carbs": 17.5, "fat": 0.1 }
+    },
+    {
+      "id": "ing-lemon",
+      "name": "Fresh Lemon",
+      "category": "Produce",
+      "defaultUnit": "whole",
+      "pantryQuantity": 4,
+      "lowStockThreshold": 2,
+      "substitutions": ["Lime", "White Wine Vinegar"],
+      "gramsPerDefaultUnit": 65,
+      "nutritionPer100g": { "calories": 29, "protein": 1.1, "carbs": 9.3, "fat": 0.3 }
+    },
+    {
+      "id": "ing-rosemary",
+      "name": "Fresh Rosemary",
+      "category": "Herbs & Spices",
+      "defaultUnit": "sprig",
+      "pantryQuantity": 2,
+      "lowStockThreshold": 4,
+      "substitutions": ["Dried Rosemary (1/3 qty)", "Fresh Thyme"],
+      "gramsPerDefaultUnit": 2,
+      "nutritionPer100g": { "calories": 131, "protein": 3.3, "carbs": 20.7, "fat": 5.9 }
+    },
+    {
+      "id": "ing-garlic",
+      "name": "Garlic Cloves",
+      "category": "Produce",
+      "defaultUnit": "clove",
+      "pantryQuantity": 10,
+      "lowStockThreshold": 4,
+      "substitutions": ["Garlic Powder (1/8 tsp per clove)", "Shallots"],
+      "gramsPerDefaultUnit": 4,
+      "nutritionPer100g": { "calories": 149, "protein": 6.4, "carbs": 33.1, "fat": 0.5 }
+    },
+    {
+      "id": "ing-olive-oil",
+      "name": "Extra Virgin Olive Oil",
+      "category": "Oils & Condiments",
+      "defaultUnit": "ml",
+      "pantryQuantity": 650,
+      "lowStockThreshold": 150,
+      "substitutions": ["Avocado Oil", "Melted Unsalted Butter"],
+      "densityGPerMl": 0.91,
+      "nutritionPer100g": { "calories": 884, "protein": 0, "carbs": 0, "fat": 100 }
+    },
+    {
+      "id": "ing-eggs",
+      "name": "Large Eggs",
+      "category": "Dairy & Eggs",
+      "defaultUnit": "whole",
+      "pantryQuantity": 10,
+      "lowStockThreshold": 4,
+      "substitutions": ["Silken Tofu (for scrambles)", "Flax Egg (baking)"],
+      "gramsPerDefaultUnit": 50,
+      "nutritionPer100g": { "calories": 143, "protein": 12.6, "carbs": 0.7, "fat": 9.5 }
+    },
+    {
+      "id": "ing-crushed-tomatoes",
+      "name": "Crushed San Marzano Tomatoes",
+      "category": "Pantry & Grains",
+      "defaultUnit": "g",
+      "pantryQuantity": 800,
+      "lowStockThreshold": 400,
+      "substitutions": ["Diced Canned Tomatoes", "Fresh Plum Tomatoes"],
+      "gramsPerDefaultUnit": 1,
+      "nutritionPer100g": { "calories": 32, "protein": 1.6, "carbs": 7.3, "fat": 0.2 }
+    },
+    {
+      "id": "ing-feta",
+      "name": "Crumbled Feta Cheese",
+      "category": "Dairy & Eggs",
+      "defaultUnit": "g",
+      "pantryQuantity": 75,
+      "lowStockThreshold": 120,
+      "substitutions": ["Goat Cheese", "Queso Fresco"],
+      "gramsPerDefaultUnit": 1,
+      "nutritionPer100g": { "calories": 264, "protein": 14.2, "carbs": 4.1, "fat": 21.3 }
+    },
+    {
+      "id": "ing-red-bell-pepper",
+      "name": "Red Bell Pepper",
+      "category": "Produce",
+      "defaultUnit": "whole",
+      "pantryQuantity": 3,
+      "lowStockThreshold": 1,
+      "substitutions": ["Yellow Bell Pepper", "Roasted Red Peppers"],
+      "gramsPerDefaultUnit": 150,
+      "nutritionPer100g": { "calories": 31, "protein": 1.0, "carbs": 6.0, "fat": 0.3 }
+    },
+    {
+      "id": "ing-yellow-onion",
+      "name": "Yellow Onion",
+      "category": "Produce",
+      "defaultUnit": "whole",
+      "pantryQuantity": 4,
+      "lowStockThreshold": 2,
+      "substitutions": ["Shallots", "Leeks"],
+      "gramsPerDefaultUnit": 150,
+      "nutritionPer100g": { "calories": 40, "protein": 1.1, "carbs": 9.3, "fat": 0.1 }
+    },
+    {
+      "id": "ing-sourdough",
+      "name": "Country Sourdough Bread",
+      "category": "Bakery",
+      "defaultUnit": "slice",
+      "pantryQuantity": 8,
+      "lowStockThreshold": 3,
+      "substitutions": ["Crusty Baguette", "Whole Wheat Toast"],
+      "gramsPerDefaultUnit": 45,
+      "nutritionPer100g": { "calories": 272, "protein": 10.8, "carbs": 51.9, "fat": 1.8 }
+    },
+    {
+      "id": "ing-salmon",
+      "name": "Wild Salmon Fillets",
+      "category": "Meat & Seafood",
+      "defaultUnit": "g",
+      "pantryQuantity": 600,
+      "lowStockThreshold": 300,
+      "substitutions": ["Arctic Char", "Firm Tofu Steaks"],
+      "gramsPerDefaultUnit": 1,
+      "nutritionPer100g": { "calories": 208, "protein": 20.4, "carbs": 0, "fat": 13.4 }
+    },
+    {
+      "id": "ing-white-miso",
+      "name": "White Miso Paste",
+      "category": "Oils & Condiments",
+      "defaultUnit": "tbsp",
+      "pantryQuantity": 12,
+      "lowStockThreshold": 4,
+      "substitutions": ["Soy Sauce + Tahini", "Red Miso (use 2/3 qty)"],
+      "gramsPerDefaultUnit": 18,
+      "densityGPerMl": 1.2,
+      "nutritionPer100g": { "calories": 199, "protein": 11.7, "carbs": 26.5, "fat": 6.0 }
+    },
+    {
+      "id": "ing-bok-choy",
+      "name": "Baby Bok Choy",
+      "category": "Produce",
+      "defaultUnit": "g",
+      "pantryQuantity": 450,
+      "lowStockThreshold": 200,
+      "substitutions": ["Napa Cabbage", "Broccolini"],
+      "gramsPerDefaultUnit": 1,
+      "nutritionPer100g": { "calories": 13, "protein": 1.5, "carbs": 2.2, "fat": 0.2 }
+    },
+    {
+      "id": "ing-jasmine-rice",
+      "name": "Jasmine Rice",
+      "category": "Pantry & Grains",
+      "defaultUnit": "g",
+      "pantryQuantity": 1500,
+      "lowStockThreshold": 400,
+      "substitutions": ["Basmati Rice", "Brown Rice"],
+      "gramsPerDefaultUnit": 1,
+      "densityGPerMl": 0.85,
+      "nutritionPer100g": { "calories": 365, "protein": 7.1, "carbs": 80.0, "fat": 0.7 }
+    },
+    {
+      "id": "ing-honey",
+      "name": "Raw Wildflower Honey",
+      "category": "Oils & Condiments",
+      "defaultUnit": "tbsp",
+      "pantryQuantity": 10,
+      "lowStockThreshold": 3,
+      "substitutions": ["Pure Maple Syrup", "Agave Nectar"],
+      "gramsPerDefaultUnit": 21,
+      "densityGPerMl": 1.42,
+      "nutritionPer100g": { "calories": 304, "protein": 0.3, "carbs": 82.4, "fat": 0 }
+    },
+    {
+      "id": "ing-farro",
+      "name": "Pearled Farro",
+      "category": "Pantry & Grains",
+      "defaultUnit": "g",
+      "pantryQuantity": 700,
+      "lowStockThreshold": 250,
+      "substitutions": ["Barley", "Quinoa", "Brown Rice"],
+      "gramsPerDefaultUnit": 1,
+      "densityGPerMl": 0.82,
+      "nutritionPer100g": { "calories": 340, "protein": 13.0, "carbs": 71.0, "fat": 2.2 }
+    },
+    {
+      "id": "ing-butternut-squash",
+      "name": "Butternut Squash",
+      "category": "Produce",
+      "defaultUnit": "g",
+      "pantryQuantity": 800,
+      "lowStockThreshold": 300,
+      "substitutions": ["Sweet Potato", "Kabocha Squash"],
+      "gramsPerDefaultUnit": 1,
+      "nutritionPer100g": { "calories": 45, "protein": 1.0, "carbs": 11.7, "fat": 0.1 }
+    },
+    {
+      "id": "ing-kale",
+      "name": "Lacinato Kale",
+      "category": "Produce",
+      "defaultUnit": "g",
+      "pantryQuantity": 280,
+      "lowStockThreshold": 150,
+      "substitutions": ["Baby Spinach", "Swiss Chard"],
+      "gramsPerDefaultUnit": 1,
+      "nutritionPer100g": { "calories": 49, "protein": 4.3, "carbs": 8.8, "fat": 0.9 }
+    },
+    {
+      "id": "ing-tahini",
+      "name": "Roasted Sesame Tahini",
+      "category": "Oils & Condiments",
+      "defaultUnit": "tbsp",
+      "pantryQuantity": 3,
+      "lowStockThreshold": 5,
+      "substitutions": ["Almond Butter", "Greek Yogurt"],
+      "gramsPerDefaultUnit": 15,
+      "densityGPerMl": 1.05,
+      "nutritionPer100g": { "calories": 595, "protein": 17.0, "carbs": 21.2, "fat": 53.8 }
+    },
+    {
+      "id": "ing-almond-flour",
+      "name": "Blanched Almond Flour",
+      "category": "Pantry & Grains",
+      "defaultUnit": "g",
+      "pantryQuantity": 600,
+      "lowStockThreshold": 200,
+      "substitutions": ["Hazelnut Meal", "All-Purpose Flour (3/4 qty)"],
+      "gramsPerDefaultUnit": 1,
+      "densityGPerMl": 0.45,
+      "nutritionPer100g": { "calories": 579, "protein": 21.2, "carbs": 21.6, "fat": 49.9 }
+    },
+    {
+      "id": "ing-blood-orange",
+      "name": "Blood Orange",
+      "category": "Produce",
+      "defaultUnit": "whole",
+      "pantryQuantity": 4,
+      "lowStockThreshold": 2,
+      "substitutions": ["Navel Orange", "Cara Cara Orange"],
+      "gramsPerDefaultUnit": 130,
+      "nutritionPer100g": { "calories": 47, "protein": 0.9, "carbs": 11.8, "fat": 0.1 }
+    },
+    {
+      "id": "ing-cane-sugar",
+      "name": "Organic Cane Sugar",
+      "category": "Pantry & Grains",
+      "defaultUnit": "g",
+      "pantryQuantity": 900,
+      "lowStockThreshold": 250,
+      "substitutions": ["Coconut Sugar", "Granulated Sugar"],
+      "gramsPerDefaultUnit": 1,
+      "densityGPerMl": 0.85,
+      "nutritionPer100g": { "calories": 387, "protein": 0, "carbs": 100, "fat": 0 }
+    },
+    {
+      "id": "ing-flatbread",
+      "name": "Artisan Flatbread",
+      "category": "Bakery",
+      "defaultUnit": "whole",
+      "pantryQuantity": 4,
+      "lowStockThreshold": 2,
+      "substitutions": ["Naan", "Pita Bread"],
+      "gramsPerDefaultUnit": 95,
+      "nutritionPer100g": { "calories": 275, "protein": 9.1, "carbs": 55.7, "fat": 1.5 }
+    },
+    {
+      "id": "ing-ricotta",
+      "name": "Whole Milk Ricotta",
+      "category": "Dairy & Eggs",
+      "defaultUnit": "g",
+      "pantryQuantity": 350,
+      "lowStockThreshold": 150,
+      "substitutions": ["Whipped Cottage Cheese", "Labneh"],
+      "gramsPerDefaultUnit": 1,
+      "nutritionPer100g": { "calories": 174, "protein": 11.3, "carbs": 3.0, "fat": 13.0 }
+    },
+    {
+      "id": "ing-chickpeas",
+      "name": "Cooked Chickpeas",
+      "category": "Pantry & Grains",
+      "defaultUnit": "can",
+      "pantryQuantity": 3,
+      "lowStockThreshold": 2,
+      "substitutions": ["Cannellini Beans", "Butter Beans"],
+      "gramsPerDefaultUnit": 240,
+      "nutritionPer100g": { "calories": 164, "protein": 8.9, "carbs": 27.4, "fat": 2.6 }
+    },
+    {
+      "id": "ing-rolled-oats",
+      "name": "Old-Fashioned Rolled Oats",
+      "category": "Pantry & Grains",
+      "defaultUnit": "g",
+      "pantryQuantity": 1100,
+      "lowStockThreshold": 300,
+      "substitutions": ["Quick Oats", "Buckwheat Groats"],
+      "gramsPerDefaultUnit": 1,
+      "densityGPerMl": 0.42,
+      "nutritionPer100g": { "calories": 389, "protein": 16.9, "carbs": 66.3, "fat": 6.9 }
+    },
+    {
+      "id": "ing-chia-seeds",
+      "name": "Black Chia Seeds",
+      "category": "Pantry & Grains",
+      "defaultUnit": "tbsp",
+      "pantryQuantity": 14,
+      "lowStockThreshold": 4,
+      "substitutions": ["Ground Flaxseed", "Hemp Hearts"],
+      "gramsPerDefaultUnit": 12,
+      "densityGPerMl": 0.72,
+      "nutritionPer100g": { "calories": 486, "protein": 16.5, "carbs": 42.1, "fat": 30.7 }
+    },
+    {
+      "id": "ing-oat-milk",
+      "name": "Unsweetened Oat Milk",
+      "category": "Dairy & Eggs",
+      "defaultUnit": "ml",
+      "pantryQuantity": 950,
+      "lowStockThreshold": 300,
+      "substitutions": ["Almond Milk", "Whole Milk"],
+      "densityGPerMl": 1.03,
+      "nutritionPer100g": { "calories": 48, "protein": 1.0, "carbs": 7.0, "fat": 1.5 }
+    },
+    {
+      "id": "ing-cannellini",
+      "name": "Cannellini White Beans",
+      "category": "Pantry & Grains",
+      "defaultUnit": "can",
+      "pantryQuantity": 0,
+      "lowStockThreshold": 2,
+      "substitutions": ["Great Northern Beans", "Chickpeas"],
+      "gramsPerDefaultUnit": 240,
+      "nutritionPer100g": { "calories": 139, "protein": 9.7, "carbs": 25.1, "fat": 0.5 }
+    },
+    {
+      "id": "ing-cumin",
+      "name": "Ground Cumin",
+      "category": "Herbs & Spices",
+      "defaultUnit": "tsp",
+      "pantryQuantity": 18,
+      "lowStockThreshold": 5,
+      "substitutions": ["Coriander", "Smoked Paprika"],
+      "gramsPerDefaultUnit": 2.1,
+      "densityGPerMl": 0.45,
+      "nutritionPer100g": { "calories": 375, "protein": 17.8, "carbs": 44.2, "fat": 22.3 }
+    }
+  ],
+  "recipes": [
+    {
+      "id": "rec-herb-chicken",
+      "title": "Herb-Roasted Lemon Chicken & Potatoes",
+      "description": "Crisp-skinned chicken thighs roasted in cast iron alongside baby Yukon potatoes, charred lemon halves, and fragrant rosemary.",
+      "category": "Dinner",
+      "difficulty": "Easy",
+      "prepMinutes": 15,
+      "cookMinutes": 40,
+      "servings": 4,
+      "imageUrl": "/src/assets/images/recipe_herb_roast_chicken_1796703966454.jpg",
+      "isFavorite": true,
+      "hasVerifiedNutrition": false,
+      "ingredients": [
+        { "id": "ri-1", "ingredientId": "ing-chicken-thighs", "name": "Bone-in Chicken Thighs", "quantity": 800, "unit": "g", "category": "Meat & Seafood", "prepNote": "patted dry", "substitution": "Chicken Breast (reduce roast time by 10m)" },
+        { "id": "ri-2", "ingredientId": "ing-baby-potatoes", "name": "Baby Yukon Potatoes", "quantity": 600, "unit": "g", "category": "Produce", "prepNote": "halved" },
+        { "id": "ri-3", "ingredientId": "ing-lemon", "name": "Fresh Lemon", "quantity": 2, "unit": "whole", "category": "Produce", "prepNote": "halved crosswise" },
+        { "id": "ri-4", "ingredientId": "ing-garlic", "name": "Garlic Cloves", "quantity": 6, "unit": "clove", "category": "Produce", "prepNote": "smashed, skin on" },
+        { "id": "ri-5", "ingredientId": "ing-rosemary", "name": "Fresh Rosemary", "quantity": 4, "unit": "sprig", "category": "Herbs & Spices" },
+        { "id": "ri-6", "ingredientId": "ing-olive-oil", "name": "Extra Virgin Olive Oil", "quantity": 2, "unit": "tbsp", "category": "Oils & Condiments" }
+      ],
+      "steps": [
+        { "id": "st-1", "instruction": "Preheat oven to 220°C (425°F) and warm a large cast-iron skillet over medium-high heat." },
+        { "id": "st-2", "instruction": "Toss halved potatoes with half the olive oil, salt, and pepper. Season chicken thighs generously on both sides." },
+        { "id": "st-3", "instruction": "Sear chicken thighs skin-side down in the hot skillet until deeply golden and crisp.", "timerMinutes": 6 },
+        { "id": "st-4", "instruction": "Flip chicken, nestle potatoes, smashed garlic, rosemary sprigs, and lemon halves around the pan. Transfer to oven and roast until internal temp reaches 74°C.", "timerMinutes": 32 },
+        { "id": "st-5", "instruction": "Rest for 5 minutes and squeeze warm roasted lemon juice over the chicken before serving.", "timerMinutes": 5 }
+      ],
+      "createdAt": "2026-12-01T10:00:00.000Z",
+      "updatedAt": "2026-12-01T10:00:00.000Z"
+    },
+    {
+      "id": "rec-shakshuka",
+      "title": "Spiced Tomato & Feta Shakshuka",
+      "description": "Eggs gently poached in a smoky cumin-spiced San Marzano tomato sauce, finished with briny feta and toasted sourdough.",
+      "category": "Breakfast",
+      "difficulty": "Easy",
+      "prepMinutes": 10,
+      "cookMinutes": 22,
+      "servings": 3,
+      "imageUrl": "/src/assets/images/recipe_shakshuka_skillet_1796703966563.jpg",
+      "isFavorite": true,
+      "hasVerifiedNutrition": true,
+      "verifiedNutrition": { "calories": 385, "protein": 19, "carbs": 29, "fat": 21 },
+      "ingredients": [
+        { "id": "ri-7", "ingredientId": "ing-olive-oil", "name": "Extra Virgin Olive Oil", "quantity": 2, "unit": "tbsp", "category": "Oils & Condiments" },
+        { "id": "ri-8", "ingredientId": "ing-yellow-onion", "name": "Yellow Onion", "quantity": 1, "unit": "whole", "category": "Produce", "prepNote": "finely diced" },
+        { "id": "ri-9", "ingredientId": "ing-red-bell-pepper", "name": "Red Bell Pepper", "quantity": 1, "unit": "whole", "category": "Produce", "prepNote": "diced" },
+        { "id": "ri-10", "ingredientId": "ing-garlic", "name": "Garlic Cloves", "quantity": 3, "unit": "clove", "category": "Produce", "prepNote": "minced" },
+        { "id": "ri-11", "ingredientId": "ing-cumin", "name": "Ground Cumin", "quantity": 1.5, "unit": "tsp", "category": "Herbs & Spices" },
+        { "id": "ri-12", "ingredientId": "ing-crushed-tomatoes", "name": "Crushed San Marzano Tomatoes", "quantity": 400, "unit": "g", "category": "Pantry & Grains" },
+        { "id": "ri-13", "ingredientId": "ing-eggs", "name": "Large Eggs", "quantity": 4, "unit": "whole", "category": "Dairy & Eggs" },
+        { "id": "ri-14", "ingredientId": "ing-feta", "name": "Crumbled Feta Cheese", "quantity": 60, "unit": "g", "category": "Dairy & Eggs" },
+        { "id": "ri-15", "ingredientId": "ing-sourdough", "name": "Country Sourdough Bread", "quantity": 3, "unit": "slice", "category": "Bakery", "prepNote": "toasted" }
+      ],
+      "steps": [
+        { "id": "st-6", "instruction": "Heat olive oil in a medium skillet over medium heat. Sauté diced onion and red bell pepper until soft and sweet.", "timerMinutes": 7 },
+        { "id": "st-7", "instruction": "Stir in minced garlic and ground cumin until fragrant, about 1 minute." },
+        { "id": "st-8", "instruction": "Pour in crushed tomatoes, season with salt, and simmer gently until thickened.", "timerMinutes": 8 },
+        { "id": "st-9", "instruction": "Make four shallow wells in the sauce, crack an egg into each, cover with a lid, and cook until whites are set.", "timerMinutes": 6 },
+        { "id": "st-10", "instruction": "Scatter crumbled feta and fresh cilantro over top. Serve hot with toasted sourdough slices." }
+      ],
+      "createdAt": "2026-12-01T11:00:00.000Z",
+      "updatedAt": "2026-12-01T11:00:00.000Z"
+    },
+    {
+      "id": "rec-miso-salmon",
+      "title": "Miso-Glazed Salmon & Sesame Greens",
+      "description": "Wild salmon fillets brushed with sweet white miso and honey glaze, broiled until caramelized and served with bok choy and jasmine rice.",
+      "category": "Dinner",
+      "difficulty": "Medium",
+      "prepMinutes": 15,
+      "cookMinutes": 14,
+      "servings": 2,
+      "imageUrl": "/src/assets/images/recipe_miso_glazed_salmon_1796703967941.jpg",
+      "isFavorite": true,
+      "hasVerifiedNutrition": false,
+      "ingredients": [
+        { "id": "ri-16", "ingredientId": "ing-salmon", "name": "Wild Salmon Fillets", "quantity": 340, "unit": "g", "category": "Meat & Seafood" },
+        { "id": "ri-17", "ingredientId": "ing-white-miso", "name": "White Miso Paste", "quantity": 2, "unit": "tbsp", "category": "Oils & Condiments" },
+        { "id": "ri-18", "ingredientId": "ing-honey", "name": "Raw Wildflower Honey", "quantity": 1, "unit": "tbsp", "category": "Oils & Condiments" },
+        { "id": "ri-19", "ingredientId": "ing-bok-choy", "name": "Baby Bok Choy", "quantity": 250, "unit": "g", "category": "Produce", "prepNote": "halved lengthwise" },
+        { "id": "ri-20", "ingredientId": "ing-jasmine-rice", "name": "Jasmine Rice", "quantity": 150, "unit": "g", "category": "Pantry & Grains" },
+        { "id": "ri-21", "ingredientId": "ing-olive-oil", "name": "Extra Virgin Olive Oil", "quantity": 1, "unit": "tbsp", "category": "Oils & Condiments" }
+      ],
+      "steps": [
+        { "id": "st-11", "instruction": "Rinse jasmine rice and cook in a covered pot with 260 ml water until fluffy.", "timerMinutes": 14 },
+        { "id": "st-12", "instruction": "Whisk white miso paste, honey, and 1 tbsp warm water into a smooth glaze. Brush over salmon fillets." },
+        { "id": "st-13", "instruction": "Broil salmon on a foil-lined sheet pan 15 cm from the heat source until blistered and flaky.", "timerMinutes": 8 },
+        { "id": "st-14", "instruction": "Steam or sear halved baby bok choy in olive oil until tender-crisp, then plate alongside rice and salmon.", "timerMinutes": 4 }
+      ],
+      "createdAt": "2026-12-02T09:00:00.000Z",
+      "updatedAt": "2026-12-02T09:00:00.000Z"
+    },
+    {
+      "id": "rec-farro-bowl",
+      "title": "Warm Farro, Squash & Kale Harvest Bowl",
+      "description": "Nutty pearled farro tossed with roasted honey-kissed butternut squash, massaged lacinato kale, and creamy lemon-tahini dressing.",
+      "category": "Lunch",
+      "difficulty": "Easy",
+      "prepMinutes": 15,
+      "cookMinutes": 30,
+      "servings": 4,
+      "imageUrl": "/src/assets/images/recipe_farro_harvest_bowl_1796703967390.jpg",
+      "isFavorite": false,
+      "hasVerifiedNutrition": false,
+      "ingredients": [
+        { "id": "ri-22", "ingredientId": "ing-farro", "name": "Pearled Farro", "quantity": 240, "unit": "g", "category": "Pantry & Grains" },
+        { "id": "ri-23", "ingredientId": "ing-butternut-squash", "name": "Butternut Squash", "quantity": 500, "unit": "g", "category": "Produce", "prepNote": "cubed" },
+        { "id": "ri-24", "ingredientId": "ing-kale", "name": "Lacinato Kale", "quantity": 180, "unit": "g", "category": "Produce", "prepNote": "stemmed and ribboned" },
+        { "id": "ri-25", "ingredientId": "ing-tahini", "name": "Roasted Sesame Tahini", "quantity": 3, "unit": "tbsp", "category": "Oils & Condiments" },
+        { "id": "ri-26", "ingredientId": "ing-lemon", "name": "Fresh Lemon", "quantity": 1, "unit": "whole", "category": "Produce", "prepNote": "juiced" },
+        { "id": "ri-27", "ingredientId": "ing-olive-oil", "name": "Extra Virgin Olive Oil", "quantity": 2, "unit": "tbsp", "category": "Oils & Condiments" },
+        { "id": "ri-28", "ingredientId": "ing-honey", "name": "Raw Wildflower Honey", "quantity": 1, "unit": "tbsp", "category": "Oils & Condiments" }
+      ],
+      "steps": [
+        { "id": "st-15", "instruction": "Toss cubed butternut squash with half the olive oil and honey. Roast at 210°C until caramelized.", "timerMinutes": 25 },
+        { "id": "st-16", "instruction": "Simmer farro in salted water until tender with a pleasant chew, then drain.", "timerMinutes": 20 },
+        { "id": "st-17", "instruction": "Whisk tahini, lemon juice, and 2 tbsp warm water into a pourable dressing. Massage kale with remaining oil and salt." },
+        { "id": "st-18", "instruction": "Assemble bowls with farro, kale, roasted squash, and generous tahini drizzle." }
+      ],
+      "createdAt": "2026-12-02T12:00:00.000Z",
+      "updatedAt": "2026-12-02T12:00:00.000Z"
+    },
+    {
+      "id": "rec-almond-cake",
+      "title": "Blood Orange & Olive Oil Almond Cake",
+      "description": "Moist Mediterranean single-layer cake made with blanched almond flour, fruity olive oil, and caramelized blood orange slices.",
+      "category": "Desserts",
+      "difficulty": "Medium",
+      "prepMinutes": 20,
+      "cookMinutes": 42,
+      "servings": 8,
+      "imageUrl": "/src/assets/images/recipe_almond_olive_cake_1796703969059.jpg",
+      "isFavorite": true,
+      "hasVerifiedNutrition": true,
+      "verifiedNutrition": { "calories": 310, "protein": 7, "carbs": 26, "fat": 20 },
+      "ingredients": [
+        { "id": "ri-29", "ingredientId": "ing-almond-flour", "name": "Blanched Almond Flour", "quantity": 220, "unit": "g", "category": "Pantry & Grains" },
+        { "id": "ri-30", "ingredientId": "ing-cane-sugar", "name": "Organic Cane Sugar", "quantity": 150, "unit": "g", "category": "Pantry & Grains" },
+        { "id": "ri-31", "ingredientId": "ing-eggs", "name": "Large Eggs", "quantity": 3, "unit": "whole", "category": "Dairy & Eggs" },
+        { "id": "ri-32", "ingredientId": "ing-olive-oil", "name": "Extra Virgin Olive Oil", "quantity": 120, "unit": "ml", "category": "Oils & Condiments" },
+        { "id": "ri-33", "ingredientId": "ing-blood-orange", "name": "Blood Orange", "quantity": 2, "unit": "whole", "category": "Produce", "prepNote": "1 thinly sliced, 1 zested & juiced" }
+      ],
+      "steps": [
+        { "id": "st-19", "instruction": "Preheat oven to 175°C (350°F). Line a 23 cm springform pan with parchment and arrange blood orange slices across the base." },
+        { "id": "st-20", "instruction": "Whisk eggs, cane sugar, orange zest, and juice until pale and slightly foamy." },
+        { "id": "st-21", "instruction": "Stream in olive oil while whisking, then fold in blanched almond flour and a pinch of sea salt until smooth." },
+        { "id": "st-22", "instruction": "Pour batter gently over orange slices and bake until golden and a toothpick comes out clean.", "timerMinutes": 42 },
+        { "id": "st-23", "instruction": "Cool 15 minutes before inverting onto a cake stand.", "timerMinutes": 15 }
+      ],
+      "createdAt": "2026-12-03T14:00:00.000Z",
+      "updatedAt": "2026-12-03T14:00:00.000Z"
+    },
+    {
+      "id": "rec-chickpea-flatbread",
+      "title": "Charred Flatbread with Whipped Ricotta & Chickpeas",
+      "description": "Crisp roasted cumin chickpeas spooned over whipped whole-milk ricotta on blistered artisan flatbread.",
+      "category": "Snacks",
+      "difficulty": "Easy",
+      "prepMinutes": 10,
+      "cookMinutes": 15,
+      "servings": 4,
+      "imageUrl": "/src/assets/images/recipe_chickpea_flatbread_1796703968100.jpg",
+      "isFavorite": false,
+      "hasVerifiedNutrition": false,
+      "ingredients": [
+        { "id": "ri-34", "ingredientId": "ing-flatbread", "name": "Artisan Flatbread", "quantity": 2, "unit": "whole", "category": "Bakery" },
+        { "id": "ri-35", "ingredientId": "ing-ricotta", "name": "Whole Milk Ricotta", "quantity": 220, "unit": "g", "category": "Dairy & Eggs" },
+        { "id": "ri-36", "ingredientId": "ing-chickpeas", "name": "Cooked Chickpeas", "quantity": 1, "unit": "can", "category": "Pantry & Grains", "prepNote": "drained and patted dry" },
+        { "id": "ri-37", "ingredientId": "ing-cumin", "name": "Ground Cumin", "quantity": 1, "unit": "tsp", "category": "Herbs & Spices" },
+        { "id": "ri-38", "ingredientId": "ing-olive-oil", "name": "Extra Virgin Olive Oil", "quantity": 2, "unit": "tbsp", "category": "Oils & Condiments" },
+        { "id": "ri-39", "ingredientId": "ing-lemon", "name": "Fresh Lemon", "quantity": 0.5, "unit": "whole", "category": "Produce", "prepNote": "zested" }
+      ],
+      "steps": [
+        { "id": "st-24", "instruction": "Toss dried chickpeas with 1 tbsp olive oil, cumin, and salt. Roast at 210°C until crisp.", "timerMinutes": 15 },
+        { "id": "st-25", "instruction": "Whip ricotta with lemon zest and remaining olive oil until light and airy." },
+        { "id": "st-26", "instruction": "Warm flatbread directly on the oven rack for 3 minutes until lightly charred, spread ricotta, and top with crispy chickpeas.", "timerMinutes": 3 }
+      ],
+      "createdAt": "2026-12-03T16:00:00.000Z",
+      "updatedAt": "2026-12-03T16:00:00.000Z"
+    },
+    {
+      "id": "rec-overnight-oats",
+      "title": "Honey Chia & Rolled Oats Jar",
+      "description": "Creamy make-ahead breakfast oats soaked overnight with oat milk, chia seeds, and wildflower honey.",
+      "category": "Breakfast",
+      "difficulty": "Easy",
+      "prepMinutes": 5,
+      "cookMinutes": 0,
+      "servings": 2,
+      "illustrationKey": "oats",
+      "isFavorite": false,
+      "hasVerifiedNutrition": false,
+      "ingredients": [
+        { "id": "ri-40", "ingredientId": "ing-rolled-oats", "name": "Old-Fashioned Rolled Oats", "quantity": 100, "unit": "g", "category": "Pantry & Grains" },
+        { "id": "ri-41", "ingredientId": "ing-chia-seeds", "name": "Black Chia Seeds", "quantity": 2, "unit": "tbsp", "category": "Pantry & Grains" },
+        { "id": "ri-42", "ingredientId": "ing-oat-milk", "name": "Unsweetened Oat Milk", "quantity": 300, "unit": "ml", "category": "Dairy & Eggs" },
+        { "id": "ri-43", "ingredientId": "ing-honey", "name": "Raw Wildflower Honey", "quantity": 1, "unit": "tbsp", "category": "Oils & Condiments" }
+      ],
+      "steps": [
+        { "id": "st-27", "instruction": "Whisk oat milk, chia seeds, and wildflower honey together in a bowl or two glass jars." },
+        { "id": "st-28", "instruction": "Stir in rolled oats until evenly submerged, seal, and refrigerate at least 4 hours or overnight." }
+      ],
+      "createdAt": "2026-12-04T08:00:00.000Z",
+      "updatedAt": "2026-12-04T08:00:00.000Z"
+    },
+    {
+      "id": "rec-tuscan-soup",
+      "title": "Tuscan White Bean & Rosemary Soup",
+      "description": "Velvety cannellini beans simmered with garlic, rosemary, lacinato kale, and crushed tomatoes in a comforting one-pot broth.",
+      "category": "Lunch",
+      "difficulty": "Easy",
+      "prepMinutes": 10,
+      "cookMinutes": 25,
+      "servings": 4,
+      "illustrationKey": "soup",
+      "isFavorite": false,
+      "hasVerifiedNutrition": false,
+      "ingredients": [
+        { "id": "ri-44", "ingredientId": "ing-cannellini", "name": "Cannellini White Beans", "quantity": 2, "unit": "can", "category": "Pantry & Grains", "prepNote": "rinsed and drained" },
+        { "id": "ri-45", "ingredientId": "ing-yellow-onion", "name": "Yellow Onion", "quantity": 1, "unit": "whole", "category": "Produce", "prepNote": "diced" },
+        { "id": "ri-46", "ingredientId": "ing-garlic", "name": "Garlic Cloves", "quantity": 4, "unit": "clove", "category": "Produce", "prepNote": "sliced" },
+        { "id": "ri-47", "ingredientId": "ing-rosemary", "name": "Fresh Rosemary", "quantity": 2, "unit": "sprig", "category": "Herbs & Spices" },
+        { "id": "ri-48", "ingredientId": "ing-kale", "name": "Lacinato Kale", "quantity": 120, "unit": "g", "category": "Produce", "prepNote": "chopped" },
+        { "id": "ri-49", "ingredientId": "ing-crushed-tomatoes", "name": "Crushed San Marzano Tomatoes", "quantity": 200, "unit": "g", "category": "Pantry & Grains" },
+        { "id": "ri-50", "ingredientId": "ing-olive-oil", "name": "Extra Virgin Olive Oil", "quantity": 2, "unit": "tbsp", "category": "Oils & Condiments" }
+      ],
+      "steps": [
+        { "id": "st-29", "instruction": "Sweat diced onion and sliced garlic in olive oil over medium heat until translucent.", "timerMinutes": 6 },
+        { "id": "st-30", "instruction": "Add crushed tomatoes, cannellini beans, rosemary sprigs, and 700 ml water. Simmer gently.", "timerMinutes": 15 },
+        { "id": "st-31", "instruction": "Lightly mash a portion of the beans against the pot wall to thicken, fold in kale, and simmer until tender.", "timerMinutes": 4 }
+      ],
+      "createdAt": "2026-12-04T12:00:00.000Z",
+      "updatedAt": "2026-12-04T12:00:00.000Z"
+    }
+  ],
+  "mealPlanTemplates": [
+    {
+      "id": "tpl-med-week",
+      "name": "Mediterranean Everyday Week",
+      "description": "Balanced weekly rotation built around olive oil, whole grains, legumes, and roasted proteins.",
+      "entries": [
+        { "dayOffset": 0, "slot": "breakfast", "recipeId": "rec-shakshuka", "servings": 2 },
+        { "dayOffset": 0, "slot": "lunch", "recipeId": "rec-farro-bowl", "servings": 2 },
+        { "dayOffset": 0, "slot": "dinner", "recipeId": "rec-herb-chicken", "servings": 4 },
+        { "dayOffset": 1, "slot": "breakfast", "recipeId": "rec-overnight-oats", "servings": 2 },
+        { "dayOffset": 1, "slot": "lunch", "recipeId": "rec-tuscan-soup", "servings": 2 },
+        { "dayOffset": 1, "slot": "dinner", "recipeId": "rec-miso-salmon", "servings": 2 },
+        { "dayOffset": 2, "slot": "breakfast", "recipeId": "rec-shakshuka", "servings": 2 },
+        { "dayOffset": 2, "slot": "lunch", "recipeId": "rec-chickpea-flatbread", "servings": 2 },
+        { "dayOffset": 2, "slot": "dinner", "recipeId": "rec-herb-chicken", "servings": 4 }
+      ],
+      "createdAt": "2026-12-01T10:00:00.000Z"
+    },
+    {
+      "id": "tpl-quick-prep",
+      "name": "30-Minute Weeknight Prep",
+      "description": "Fast, low-cleanup meals focused on make-ahead oats, soups, and quick skillet dishes.",
+      "entries": [
+        { "dayOffset": 0, "slot": "breakfast", "recipeId": "rec-overnight-oats", "servings": 2 },
+        { "dayOffset": 0, "slot": "lunch", "recipeId": "rec-tuscan-soup", "servings": 4 },
+        { "dayOffset": 0, "slot": "dinner", "recipeId": "rec-miso-salmon", "servings": 2 },
+        { "dayOffset": 1, "slot": "breakfast", "recipeId": "rec-overnight-oats", "servings": 2 },
+        { "dayOffset": 1, "slot": "dinner", "recipeId": "rec-chickpea-flatbread", "servings": 2 }
+      ],
+      "createdAt": "2026-12-02T10:00:00.000Z"
+    }
+  ]
+}
