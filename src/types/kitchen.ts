@@ -42,6 +42,7 @@ export type MeasurementUnit =
 
 export type MealSlot = 'breakfast' | 'lunch' | 'dinner';
 
+/** Macronutrient and caloric values. */
 export interface MacroValues {
   calories: number;
   protein: number;
@@ -49,6 +50,7 @@ export interface MacroValues {
   fat: number;
 }
 
+/** Single ingredient entry within a recipe. */
 export interface RecipeIngredient {
   id: string;
   ingredientId?: string;
@@ -60,12 +62,14 @@ export interface RecipeIngredient {
   substitution?: string;
 }
 
+/** Single ordered preparation step with optional timer. */
 export interface RecipeStep {
   id: string;
   instruction: string;
   timerMinutes?: number;
 }
 
+/** Complete recipe record including ingredients, steps, and nutrition. */
 export interface Recipe {
   id: string;
   title: string;
