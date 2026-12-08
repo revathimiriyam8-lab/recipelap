@@ -190,6 +190,7 @@ function sanitizeDifficulty(raw: string | undefined): DifficultyLevel {
   return 'Medium';
 }
 
+/** Parses and validates recipe records from raw JSON input. */
 export function parseRecipesFromJson(rawJson: string): {
   recipes: Recipe[];
   errors: string[];
