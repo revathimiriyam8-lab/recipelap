@@ -47,6 +47,7 @@ export function findLibraryMatch(
   });
 }
 
+/** Calculates recipe nutrition using verified label data or ingredient-level estimation. */
 export function calculateRecipeNutrition(
   recipe: Recipe,
   library: IngredientLibraryItem[],
@@ -152,6 +153,7 @@ export function calculateRecipeNutrition(
   };
 }
 
+/** Aggregated macronutrient summary for all meals scheduled on a single date. */
 export interface DailyNutritionSummary {
   date: string;
   totals: MacroValues;
@@ -165,6 +167,7 @@ export interface DailyNutritionSummary {
   }>;
 }
 
+/** Summarizes total daily nutrition across all meal plan entries for a date. */
 export function summarizeDailyNutrition(
   date: string,
   mealPlans: MealPlanEntry[],
