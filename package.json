@@ -1,6 +1,7 @@
 {
   "name": "react-example",
   "private": true,
+  "description": "A comprehensive recipe management, meal planning, nutrition tracking, and kitchen organization workspace.",
   "version": "0.0.0",
   "type": "module",
   "scripts": {
