@@ -1,5 +1,6 @@
 import { IngredientCategory, MeasurementUnit } from '../types/kitchen';
 
+/** Ordered list of all supported measurement units. */
 export const ALL_UNITS: MeasurementUnit[] = [
   'g',
   'kg',
@@ -20,6 +21,7 @@ export const ALL_UNITS: MeasurementUnit[] = [
   'pinch',
 ];
 
+/** Ordered list of all supported grocery/pantry categories. */
 export const INGREDIENT_CATEGORIES: IngredientCategory[] = [
   'Produce',
   'Dairy & Eggs',
@@ -47,8 +49,10 @@ const VOLUME_TO_ML: Partial<Record<MeasurementUnit, number>> = {
   cup: 236.588,
 };
 
+/** Dimension family used to determine unit conversion compatibility. */
 export type UnitFamily = 'mass' | 'volume' | 'count';
 
+/** Returns the unit family (mass, volume, or count) for a measurement unit. */
 export function getUnitFamily(unit: MeasurementUnit): UnitFamily {
   if (unit in MASS_TO_GRAMS) return 'mass';
   if (unit in VOLUME_TO_ML) return 'volume';
