@@ -6,8 +6,10 @@ import {
 } from '../types/kitchen';
 import { estimateGramsForIngredient, normalizeIngredientKey } from './units';
 
+/** Indicates whether nutrition values come from verified labels or ingredient estimation. */
 export type NutritionSource = 'verified' | 'estimated';
 
+/** Per-ingredient macronutrient breakdown for an estimated recipe. */
 export interface IngredientNutritionBreakdown {
   ingredientName: string;
   estimatedGrams: number;
