@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-cream: #FBF8F3;
+  --color-linen: #F3EDE2;
+  --color-linen-deep: #EAE1D2;
+  --color-parchment: #E2D9C8;
+  --color-brown-900: #33261F;
+  --color-brown-700: #59463B;
+  --color-brown-500: #7B675B;
+  --color-sage-700: #38503D;
+  --color-sage-600: #4A6650;
+  --color-sage-100: #E8EFE9;
+  --color-terracotta-700: #A3442C;
+  --color-terracotta-600: #BF553A;
+  --color-terracotta-100: #F8E8E3;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100vh;
+    background-color: #FBF8F3;
+    color: #33261F;
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  .font-display {
+    font-family: "Fraunces", Georgia, serif;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Smooth custom scrollbars for warm culinary theme */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F3EDE2;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D4C8B4;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B9AA92;
+}
+
+/* Print stylesheet for Printable Recipe Cards & Shopping Lists */
+@media print {
+  body {
+    background: #FFFFFF !important;
+    color: #1A1410 !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .print-card {
+    border: 1px solid #D4C8B4 !important;
+    box-shadow: none !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+    background: #FFFFFF !important;
+  }
+}
