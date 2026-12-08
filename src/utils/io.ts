@@ -8,6 +8,7 @@ import {
 } from '../types/kitchen';
 import { ALL_UNITS, INGREDIENT_CATEGORIES } from './units';
 
+/** Triggers a browser file download for generated text/CSV/JSON content. */
 export function downloadTextFile(filename: string, content: string, mimeType: string): void {
   const blob = new Blob([content], { type: mimeType });
   const url = URL.createObjectURL(blob);
