@@ -106,6 +106,7 @@ export interface IngredientLibraryItem {
   nutritionPer100g: MacroValues;
 }
 
+/** Scheduled meal entry on a specific calendar date and slot. */
 export interface MealPlanEntry {
   id: string;
   date: string; // YYYY-MM-DD
@@ -128,6 +129,7 @@ export interface ReusableMealPlanTemplate {
   createdAt: string;
 }
 
+/** Grocery item in the smart shopping list. */
 export interface ShoppingListItem {
   id: string;
   name: string;
@@ -140,6 +142,7 @@ export interface ShoppingListItem {
   ingredientId?: string;
 }
 
+/** Daily macronutrient and calorie goals. */
 export interface NutritionTargets {
   calories: number;
   protein: number;
@@ -168,3 +171,9 @@ export interface KitchenStoreData {
   recentlyViewedIds: string[];
   nutritionTargets: NutritionTargets;
 }
+
+/** Lightweight summary projection of a recipe for list and card views. */
+export type RecipeSummary = Pick<
+  Recipe,
+  'id' | 'title' | 'category' | 'difficulty' | 'prepMinutes' | 'cookMinutes' | 'servings'
+>;
