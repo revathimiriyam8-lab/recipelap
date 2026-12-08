@@ -1,6 +1,11 @@
 {
-  "name": "RecipeLab",
-  "description": "A comprehensive recipe management, meal planning, nutrition tracking, and kitchen organization workspace.",
-  "requestFramePermissions": [],
-  "majorCapabilities": []
+    "name":  "RecipeLab",
+    "description":  "A comprehensive recipe management, meal planning, nutrition tracking, and kitchen organization workspace.",
+    "requestFramePermissions":  [
+
+                                ],
+    "majorCapabilities":  [
+
+                          ],
+    "version":  "1.0.0"
 }
