@@ -18,3 +18,7 @@ View your app in AI Studio: https://ai.studio/apps/8bb3cfe0-f1bf-4fc3-a1c8-68d4e
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+
+## Overview
+
+RecipeLab is a comprehensive recipe management, meal planning, nutrition tracking, and kitchen organization workspace.
