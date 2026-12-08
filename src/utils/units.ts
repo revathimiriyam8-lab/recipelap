@@ -59,6 +59,7 @@ export function getUnitFamily(unit: MeasurementUnit): UnitFamily {
   return 'count';
 }
 
+/** Returns all units compatible with the given unit for conversion. */
 export function getCompatibleUnits(unit: MeasurementUnit): MeasurementUnit[] {
   const family = getUnitFamily(unit);
   if (family === 'mass') return ['g', 'kg', 'oz', 'lb'];
@@ -66,6 +67,7 @@ export function getCompatibleUnits(unit: MeasurementUnit): MeasurementUnit[] {
   return [unit];
 }
 
+/** Converts a quantity between two compatible units, or returns null if incompatible. */
 export function convertUnit(
   quantity: number,
   fromUnit: MeasurementUnit,
@@ -90,8 +92,10 @@ export function convertUnit(
   return null;
 }
 
+/** Target unit system preference for recipe scaling and display. */
 export type UnitSystem = 'original' | 'metric' | 'imperial';
 
+/** Converts a quantity and unit to the preferred metric or imperial system. */
 export function convertToSystemUnit(
   quantity: number,
   unit: MeasurementUnit,
