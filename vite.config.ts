@@ -4,6 +4,9 @@ import fs from 'fs';
 import path from 'path';
 import {defineConfig} from 'vite';
 
+/**
+ * Vite configuration for RecipeLab.
+ */
 export default defineConfig(() => {
   return {
     plugins: [
