@@ -22,3 +22,10 @@ View your app in AI Studio: https://ai.studio/apps/8bb3cfe0-f1bf-4fc3-a1c8-68d4e
 ## Overview
 
 RecipeLab is a comprehensive recipe management, meal planning, nutrition tracking, and kitchen organization workspace.
+
+## Available Scripts
+
+- `npm run dev` — Start the Vite development server
+- `npm run build` — Build the production bundle
+- `npm run lint` — Run TypeScript type checking (`tsc --noEmit`)
+- `npm run preview` — Preview the production build locally
