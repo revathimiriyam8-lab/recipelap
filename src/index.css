@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-ivory: #FAF8F3;
+  --color-paper: #FFFFFF;
+  --color-beige: #F1ECE1;
+  --color-beige-deep: #E5DEC9;
+  --color-border-warm: #DFD7C8;
+  --color-charcoal: #1E2022;
+  --color-charcoal-soft: #4B4E52;
+  --color-charcoal-muted: #72767A;
+  --color-emerald-brand: #146C53;
+  --color-emerald-light: #1D8A6B;
+  --color-emerald-tint: #E8F3EE;
+  --color-purple-brand: #6B5B8C;
+  --color-purple-light: #8371A6;
+  --color-purple-tint: #F1EEF6;
+  --color-amber-brand: #B4691E;
+  --color-crimson-brand: #B83838;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100%;
+    overflow-x: hidden;
+    font-family: var(--font-sans);
+    background-color: var(--color-ivory);
+    color: var(--color-charcoal);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom subtle scrollbars for dense data tables */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F1ECE1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CFC6B4;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B5AA96;
+}
+
+/* Edge-to-edge zero left/right gap workspace layout */
+.workspace-edge > div {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding-bottom: 1.5rem;
+}
+
+.workspace-edge > div > :first-child {
+  padding: 1.25rem 1.5rem;
+  background-color: #FFFFFF;
+  border-bottom: 1px solid #DFD7C8;
+}
+
+.workspace-edge .rounded-lg {
+  border-radius: 0;
+}
+
+.workspace-edge > div > .bg-white,
+.workspace-edge > div > .grid.bg-white,
+.workspace-edge > div > form.bg-white {
+  border-left-width: 0;
+  border-right-width: 0;
+}
+
+.workspace-edge > div > .space-y-3 > h2,
+.workspace-edge > div > .space-y-3 > .flex,
+.workspace-edge > div > section > h2,
+.workspace-edge > div > section > div > h2 {
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+.workspace-edge > div > .space-y-3 > .bg-white {
+  border-left-width: 0;
+  border-right-width: 0;
+}
+
