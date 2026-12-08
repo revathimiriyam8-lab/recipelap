@@ -333,6 +333,7 @@ export function parseRecipesFromJson(rawJson: string): {
   return { recipes, errors };
 }
 
+/** Parses and normalizes recipe rows from CSV text input. */
 export function parseRecipesFromCsv(rawCsv: string): {
   recipes: Recipe[];
   errors: string[];
@@ -456,6 +457,7 @@ export function parseRecipesFromCsv(rawCsv: string): {
   return { recipes, errors };
 }
 
+/** Validates a full RecipeLab JSON backup snapshot before restoring. */
 export function validateBackupSnapshot(rawJson: string): {
   data: KitchenStoreData | null;
   error: string | null;
