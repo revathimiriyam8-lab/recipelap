@@ -1,5 +1,7 @@
+/** Supported recipe preparation difficulty levels. */
 export type DifficultyLevel = 'Easy' | 'Medium' | 'Hard';
 
+/** Built-in recipe collection categories. */
 export type BuiltInCategory =
   | 'Breakfast'
   | 'Lunch'
@@ -7,6 +9,7 @@ export type BuiltInCategory =
   | 'Snacks'
   | 'Desserts';
 
+/** Grocery aisle and pantry storage categories. */
 export type IngredientCategory =
   | 'Produce'
   | 'Dairy & Eggs'
@@ -17,6 +20,7 @@ export type IngredientCategory =
   | 'Bakery'
   | 'Other';
 
+/** Supported mass, volume, and count measurement units. */
 export type MeasurementUnit =
   | 'g'
   | 'kg'
