@@ -17,6 +17,7 @@ export interface IngredientNutritionBreakdown {
   macros: MacroValues;
 }
 
+/** Computed per-serving and total nutrition result for a recipe. */
 export interface RecipeNutritionResult {
   perServing: MacroValues;
   totalBatch: MacroValues;
@@ -26,6 +27,7 @@ export interface RecipeNutritionResult {
   breakdown: IngredientNutritionBreakdown[];
 }
 
+/** Finds the best matching ingredient library item by ID or normalized name. */
 export function findLibraryMatch(
   name: string,
   ingredientId: string | undefined,
