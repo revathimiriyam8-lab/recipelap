@@ -77,6 +77,10 @@
 
 /* Print stylesheet for Printable Recipe Cards & Shopping Lists */
 @media print {
+  @page {
+    margin: 1.5cm;
+  }
+
   body {
     background: #FFFFFF !important;
     color: #1A1410 !important;
