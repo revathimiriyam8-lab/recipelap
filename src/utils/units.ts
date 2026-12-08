@@ -142,6 +142,7 @@ export function convertToSystemUnit(
  * Formats culinary quantities cleanly with common fractions for US/count units
  * and crisp decimal rounding for metric units.
  */
+/** Formats numeric quantities cleanly, using kitchen fractions for imperial/count units. */
 export function formatQuantity(value: number, unit?: MeasurementUnit): string {
   if (!Number.isFinite(value) || value <= 0) return '0';
 
@@ -183,6 +184,7 @@ export function formatQuantity(value: number, unit?: MeasurementUnit): string {
   return (Math.round(value * 100) / 100).toString();
 }
 
+/** Normalizes an ingredient name into a canonical lookup key. */
 export function normalizeIngredientKey(name: string): string {
   return name
     .trim()
@@ -244,6 +246,7 @@ export function sumCompatibleQuantities(
   return null;
 }
 
+/** Estimates weight in grams for an ingredient quantity using density and default unit weights. */
 export function estimateGramsForIngredient(
   quantity: number,
   unit: MeasurementUnit,
