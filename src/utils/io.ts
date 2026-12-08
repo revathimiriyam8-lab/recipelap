@@ -80,6 +80,7 @@ export function recipesToCsv(recipes: Recipe[]): string {
   return [headers.join(','), ...rows].join('\n');
 }
 
+/** Serializes shopping list items into a CSV export string. */
 export function shoppingListToCsv(items: ShoppingListItem[]): string {
   const headers = ['category', 'item', 'quantity', 'unit', 'purchased', 'sourceRecipes'];
   const rows = items.map((item) =>
@@ -97,6 +98,7 @@ export function shoppingListToCsv(items: ShoppingListItem[]): string {
   return [headers.join(','), ...rows].join('\n');
 }
 
+/** Formats shopping list items grouped by aisle category as plain text. */
 export function shoppingListToPlainText(items: ShoppingListItem[]): string {
   const grouped = new Map<string, ShoppingListItem[]>();
   for (const item of items) {
