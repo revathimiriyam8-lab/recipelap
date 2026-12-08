@@ -1,4 +1,4 @@
-﻿node_modules/
+node_modules/
 build/
 dist/
 coverage/
@@ -11,3 +11,8 @@ coverage/
 .vscode/
 .idea/
 *.swp
+
+# Caches & Temp
+.eslintcache
+.vite/
+*.tsbuildinfo
