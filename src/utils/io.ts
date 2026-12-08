@@ -29,6 +29,7 @@ function escapeCsvCell(value: string | number | boolean | undefined): string {
   return str;
 }
 
+/** Serializes an array of recipes into an RFC-4180 compatible CSV string. */
 export function recipesToCsv(recipes: Recipe[]): string {
   const headers = [
     'title',
