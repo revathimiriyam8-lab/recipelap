@@ -116,6 +116,7 @@ export const CalculatorView: React.FC<CalculatorViewProps> = ({
 
   const multiplier = Math.round((targetServings / Math.max(1, recipe.servings)) * 100) / 100;
 
+  // Render scaled ingredients table and nutrition summary
   return (
     <div className="flex-1 flex flex-col w-full divide-y divide-[#E2D9C8]">
       {/* Controls Bar */}
