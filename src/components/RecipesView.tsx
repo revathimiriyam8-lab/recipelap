@@ -137,6 +137,7 @@ export const RecipesView: React.FC<RecipesViewProps> = ({
     window.print();
   };
 
+  // Render detailed recipe view when a recipe is selected
   if (selectedRecipe && selectedNutrition) {
     return (
       <div className="flex-1 flex flex-col w-full divide-y divide-[#E2D9C8]">
