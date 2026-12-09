@@ -136,6 +136,7 @@ export const CookingModeView: React.FC<CookingModeViewProps> = ({
     : 'bg-[#FFFFFF] border-[#E2D9C8]';
   const mutedText = dimSurface ? 'text-[#D4C8B4]' : 'text-[#59463B]';
 
+  // Render full-screen cooking mode overlay
   return (
     <div className={`fixed inset-0 z-50 overflow-y-auto flex flex-col ${surfaceBg} transition-colors`}>
       {/* Top Bar */}
