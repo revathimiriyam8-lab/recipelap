@@ -12,6 +12,7 @@ import {
   summarizeDailyNutrition,
 } from '../utils/nutrition';
 
+/** Props for the daily nutrition tracking and recipe comparison view. */
 interface NutritionViewProps {
   recipes: Recipe[];
   ingredients: IngredientLibraryItem[];
