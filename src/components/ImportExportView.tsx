@@ -17,6 +17,7 @@ import {
   validateBackupSnapshot,
 } from '../utils/io';
 
+/** Props for the recipe import, export, and workspace backup view. */
 interface ImportExportViewProps {
   data: KitchenStoreData;
   categories: string[];
