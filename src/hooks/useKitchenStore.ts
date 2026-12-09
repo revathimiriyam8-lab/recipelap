@@ -476,6 +476,7 @@ export function useKitchenStore() {
     []
   );
 
+  /** Toggles purchased state for a shopping list item and optionally restocks pantry. */
   const toggleShoppingItem = useCallback((itemId: string, restockPantry = false) => {
     setData((prev) => {
       const target = prev.shoppingList.find((i) => i.id === itemId);
@@ -517,6 +518,7 @@ export function useKitchenStore() {
     });
   }, []);
 
+  /** Adds or merges a custom item into the shopping list. */
   const addShoppingItem = useCallback((item: Omit<ShoppingListItem, 'id'>) => {
     setData((prev) => {
       const key = normalizeIngredientKey(item.name);
