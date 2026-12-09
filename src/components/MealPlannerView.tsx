@@ -140,7 +140,7 @@ export const MealPlannerView: React.FC<MealPlannerViewProps> = ({
   // Render planner toolbar, weekly grid, and template drawers
   return (
     <div className="flex-1 flex flex-col w-full divide-y divide-[#E2D9C8]">
-      {/* Planner Toolbar */}
+      {/* Planner Toolbar & View Mode Switcher */}
       <section className="w-full bg-[#FFFFFF] p-5 sm:p-6 flex flex-wrap items-center justify-between gap-4">
         <div className="flex flex-wrap items-center gap-3">
           <div className="inline-flex items-center p-1 bg-[#F3EDE2] rounded-lg">
