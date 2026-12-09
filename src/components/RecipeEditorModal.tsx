@@ -20,6 +20,7 @@ interface RecipeEditorModalProps {
   onClose: () => void;
 }
 
+/** Modal form for creating and editing recipes, ingredients, steps, and verified nutrition. */
 export const RecipeEditorModal: React.FC<RecipeEditorModalProps> = ({
   initialRecipe,
   categories,
