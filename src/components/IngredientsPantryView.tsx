@@ -27,6 +27,7 @@ interface IngredientsPantryViewProps {
   onAddToShoppingList: (item: Omit<ShoppingListItem, 'id'>) => void;
 }
 
+/** Manages pantry stock levels, low-stock alerts, substitutions, and ingredient nutrition. */
 export const IngredientsPantryView: React.FC<IngredientsPantryViewProps> = ({
   ingredients,
   onUpsertIngredient,
