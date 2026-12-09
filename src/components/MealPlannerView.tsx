@@ -1,3 +1,4 @@
+/** @module MealPlannerView */
 import React, { useMemo, useState } from 'react';
 import {
   BookmarkPlus,
