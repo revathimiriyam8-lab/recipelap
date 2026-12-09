@@ -134,6 +134,7 @@ export const IngredientsPantryView: React.FC<IngredientsPantryViewProps> = ({
     return 1;
   };
 
+  // Render pantry filters, stock table, and add/edit drawer
   return (
     <div className="flex-1 flex flex-col w-full divide-y divide-[#E2D9C8]">
       {/* Header Controls */}
