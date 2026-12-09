@@ -20,6 +20,7 @@ interface LandingPageViewProps {
   onStartCooking: (recipe: Recipe) => void;
 }
 
+/** Editorial welcome and feature showcase for RecipeLab. */
 export const LandingPageView: React.FC<LandingPageViewProps> = ({
   recipes,
   ingredients,
