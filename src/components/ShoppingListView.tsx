@@ -92,6 +92,7 @@ export const ShoppingListView: React.FC<ShoppingListViewProps> = ({
     setCustomQty(1);
   };
 
+  // Render shopping list actions, quick-add form, and grouped items
   return (
     <div className="flex-1 flex flex-col w-full divide-y divide-[#E2D9C8]">
       {/* Generator & Export Controls */}
