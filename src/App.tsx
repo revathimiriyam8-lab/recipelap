@@ -22,6 +22,7 @@ import { ActiveView, Recipe } from './types/kitchen';
 
 const BUILTIN_CATEGORIES = ['Breakfast', 'Lunch', 'Dinner', 'Snacks', 'Desserts'];
 
+/** Root RecipeLab application component managing navigation, modals, and workspace state. */
 export default function App() {
   const {
     data,
