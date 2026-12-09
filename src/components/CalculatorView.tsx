@@ -22,6 +22,7 @@ interface CalculatorViewProps {
   initialRecipeId?: string | null;
 }
 
+/** Interactive recipe scaling, unit system switching, and macro calculator view. */
 export const CalculatorView: React.FC<CalculatorViewProps> = ({
   recipes,
   ingredients,
