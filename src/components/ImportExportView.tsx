@@ -131,6 +131,7 @@ export const ImportExportView: React.FC<ImportExportViewProps> = ({
 
   const selectedSingleRecipe = data.recipes.find((r) => r.id === singleRecipeId);
 
+  // Render import, export, and backup cards
   return (
     <div className="flex-1 flex flex-col w-full divide-y divide-[#E2D9C8]">
       {statusMessage && (
