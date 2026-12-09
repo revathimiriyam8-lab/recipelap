@@ -24,6 +24,7 @@ import {
   shoppingListToPlainText,
 } from '../utils/io';
 
+/** Props for the aisle-grouped smart shopping list view. */
 interface ShoppingListViewProps {
   items: ShoppingListItem[];
   onGenerateFromRange: (
