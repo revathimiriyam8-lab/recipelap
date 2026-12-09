@@ -1,3 +1,4 @@
+/** @module ImportExportView */
 import React, { useState } from 'react';
 import {
   CheckCircle2,
