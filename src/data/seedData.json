@@ -2,6 +2,7 @@
   "version": 1,
   "schemaVersion": "1.0.0",
   "locale": "en-US",
+  "defaultUnitSystem": "metric",
   "customCategories": ["Weeknight Quick", "Mediterranean"],
   "nutritionTargets": {
     "calories": 2100,
