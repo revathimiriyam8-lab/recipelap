@@ -11,6 +11,7 @@ import {
 } from '../types/kitchen';
 import { ALL_UNITS, INGREDIENT_CATEGORIES } from '../utils/units';
 
+/** Props for the recipe creation and editing modal dialog. */
 interface RecipeEditorModalProps {
   initialRecipe?: Recipe | null;
   categories: string[];
