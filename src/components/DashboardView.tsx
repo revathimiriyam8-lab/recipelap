@@ -39,6 +39,7 @@ const SLOT_LABELS: Record<MealSlot, string> = {
   dinner: 'Dinner',
 };
 
+/** Main dashboard showing today's meals, pantry alerts, and recent recipes. */
 export const DashboardView: React.FC<DashboardViewProps> = ({
   recipes,
   ingredients,
