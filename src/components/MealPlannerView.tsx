@@ -43,6 +43,7 @@ const SLOTS: Array<{ id: MealSlot; label: string }> = [
   { id: 'dinner', label: 'Dinner' },
 ];
 
+/** Interactive weekly/daily meal calendar with reusable templates and grocery list generation. */
 export const MealPlannerView: React.FC<MealPlannerViewProps> = ({
   recipes,
   ingredients,
