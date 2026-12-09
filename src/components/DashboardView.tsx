@@ -20,6 +20,7 @@ import { summarizeDailyNutrition } from '../utils/nutrition';
 import { formatQuantity } from '../utils/units';
 import { RecipeArtwork } from './RecipeArtwork';
 
+/** Props for the culinary workspace overview dashboard. */
 interface DashboardViewProps {
   recipes: Recipe[];
   ingredients: IngredientLibraryItem[];
