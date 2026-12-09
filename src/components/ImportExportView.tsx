@@ -50,6 +50,7 @@ const SAMPLE_JSON_IMPORT = `[
 const SAMPLE_CSV_IMPORT = `title,description,category,difficulty,prepMinutes,cookMinutes,servings,isFavorite,ingredients,steps,hasVerifiedNutrition,calories,protein,carbs,fat
 "Lemon Mint Cucumber Salad","Crisp sliced cucumbers tossed with lemon zest and fresh mint.","Lunch","Easy",10,0,2,false,"2|whole|Persian Cucumber|Produce|thinly sliced; 1|whole|Fresh Lemon|Produce|juiced; 1|tbsp|Extra Virgin Olive Oil|Oils & Condiments","Toss cucumber slices with lemon juice, olive oil, and torn mint leaves.",false,,,,`;
 
+/** Handles JSON/CSV recipe import, collection export, and full workspace backup/restore. */
 export const ImportExportView: React.FC<ImportExportViewProps> = ({
   data,
   categories,
