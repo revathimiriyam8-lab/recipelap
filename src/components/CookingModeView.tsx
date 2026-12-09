@@ -15,6 +15,7 @@ import {
 import { Recipe } from '../types/kitchen';
 import { formatQuantity } from '../utils/units';
 
+/** Props for the distraction-free step-by-step cooking mode overlay. */
 interface CookingModeViewProps {
   recipe: Recipe;
   initialServings?: number;
