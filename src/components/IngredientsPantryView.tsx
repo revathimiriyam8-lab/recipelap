@@ -18,6 +18,7 @@ import {
 } from '../types/kitchen';
 import { ALL_UNITS, INGREDIENT_CATEGORIES } from '../utils/units';
 
+/** Props for the ingredient library and pantry inventory manager. */
 interface IngredientsPantryViewProps {
   ingredients: IngredientLibraryItem[];
   onUpsertIngredient: (item: IngredientLibraryItem) => void;
