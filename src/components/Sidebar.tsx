@@ -29,6 +29,7 @@ interface NavItem {
   count?: number;
 }
 
+/** Primary navigation sidebar for switching between RecipeLab views. */
 export const Sidebar: React.FC<SidebarProps> = ({
   activeView,
   onNavigate,
