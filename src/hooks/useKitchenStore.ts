@@ -172,6 +172,7 @@ function loadFromStorage(): KitchenStoreData {
   }
 }
 
+/** Central persisted state store hook for RecipeLab recipes, planner, pantry, and shopping list. */
 export function useKitchenStore() {
   const [data, setData] = useState<KitchenStoreData>(() => loadFromStorage());
 
