@@ -22,6 +22,7 @@ interface CookingModeViewProps {
   onExit: () => void;
 }
 
+/** Active kitchen countdown timer state. */
 interface ActiveTimer {
   id: string;
   label: string;
