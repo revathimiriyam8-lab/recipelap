@@ -45,6 +45,7 @@ interface RecipesViewProps {
 
 const BUILTIN_CATEGORIES = ['Breakfast', 'Lunch', 'Dinner', 'Snacks', 'Desserts'];
 
+/** Browse, search, filter, inspect, and manage recipes and collections. */
 export const RecipesView: React.FC<RecipesViewProps> = ({
   recipes,
   customCategories,
