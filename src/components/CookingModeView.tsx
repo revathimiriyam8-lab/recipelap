@@ -62,6 +62,7 @@ function formatTimer(seconds: number): string {
   return `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
 }
 
+/** Full-screen guided cooking mode with ingredient checklist and timers. */
 export const CookingModeView: React.FC<CookingModeViewProps> = ({
   recipe,
   initialServings,
