@@ -89,6 +89,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
   const purchasedCount = shoppingList.length - remainingShopping.length;
   const lowStockItems = ingredients.filter((i) => i.pantryQuantity <= i.lowStockThreshold);
 
+  // Render dashboard summary cards and weekly snapshot
   return (
     <div className="flex-1 flex flex-col w-full divide-y divide-[#E2D9C8]">
       {/* Today's Kitchen Hero Strip */}
