@@ -6,6 +6,7 @@ interface RecipeArtworkProps {
   className?: string;
 }
 
+/** Renders recipe photography with graceful fallback artwork. */
 export const RecipeArtwork: React.FC<RecipeArtworkProps> = ({ recipe, className = '' }) => {
   const [imgError, setImgError] = useState(false);
 
