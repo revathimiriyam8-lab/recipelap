@@ -1,3 +1,4 @@
+/** @module DashboardView */
 import React from 'react';
 import {
   ArrowRight,
