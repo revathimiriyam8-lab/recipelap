@@ -4,6 +4,7 @@
   "locale": "en-US",
   "defaultUnitSystem": "metric",
   "source": "RecipeLab Curated",
+  "lastSeeded": "2026-12-08",
   "customCategories": ["Weeknight Quick", "Mediterranean"],
   "nutritionTargets": {
     "calories": 2100,
