@@ -170,6 +170,7 @@ export default function App() {
     );
   }
 
+  // Render main workspace shell with Sidebar, TopBar, active view, and overlays
   return (
     <div className="min-h-screen flex bg-[#FBF8F3] text-[#33261F]">
       <Sidebar
