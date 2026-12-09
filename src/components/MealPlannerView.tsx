@@ -21,6 +21,7 @@ import {
 import { addDays, formatLocalDate, getMondayOfWeek } from '../hooks/useKitchenStore';
 import { summarizeDailyNutrition } from '../utils/nutrition';
 
+/** Props for the weekly and daily meal planner view. */
 interface MealPlannerViewProps {
   recipes: Recipe[];
   ingredients: IngredientLibraryItem[];
