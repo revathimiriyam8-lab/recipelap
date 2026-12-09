@@ -3,6 +3,7 @@
   "schemaVersion": "1.0.0",
   "locale": "en-US",
   "defaultUnitSystem": "metric",
+  "source": "RecipeLab Curated",
   "customCategories": ["Weeknight Quick", "Mediterranean"],
   "nutritionTargets": {
     "calories": 2100,
