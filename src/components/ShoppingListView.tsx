@@ -38,6 +38,7 @@ interface ShoppingListViewProps {
   onClearPurchased: () => void;
 }
 
+/** Interactive shopping list grouped by grocery aisle with pantry restock and exports. */
 export const ShoppingListView: React.FC<ShoppingListViewProps> = ({
   items,
   onGenerateFromRange,
