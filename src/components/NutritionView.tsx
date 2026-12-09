@@ -21,6 +21,7 @@ interface NutritionViewProps {
   onUpdateTargets: (targets: NutritionTargets) => void;
 }
 
+/** Tracks daily macro targets, scheduled meal nutrition, and side-by-side recipe comparisons. */
 export const NutritionView: React.FC<NutritionViewProps> = ({
   recipes,
   ingredients,
