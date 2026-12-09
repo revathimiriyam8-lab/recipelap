@@ -37,6 +37,7 @@ export const LandingPageView: React.FC<LandingPageViewProps> = ({
     (i) => i.pantryQuantity <= i.lowStockThreshold
   ).length;
 
+  // Render editorial hero and feature entry points
   return (
     <div className="min-h-screen w-full flex flex-col bg-[#FBF8F3] text-[#33261F]">
       {/* Top Bar Contract: 3 zones, gap-8, single-line */}
