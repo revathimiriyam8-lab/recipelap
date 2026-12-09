@@ -1,3 +1,4 @@
+/** @module NutritionView */
 import React, { useMemo, useState } from 'react';
 import { Info, ShieldCheck, Sliders } from 'lucide-react';
 import {
