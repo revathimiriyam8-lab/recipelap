@@ -19,6 +19,7 @@ const VIEW_LABELS: Record<ActiveView, string> = {
   'import-export': 'Import & Export',
 };
 
+/** Top workspace bar displaying the active view title and quick actions. */
 export const TopBar: React.FC<TopBarProps> = ({
   activeView,
   onOpenMobileNav,
