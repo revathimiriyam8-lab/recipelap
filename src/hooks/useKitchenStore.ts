@@ -22,6 +22,7 @@ export function formatLocalDate(date: Date): string {
   return `${y}-${m}-${d}`;
 }
 
+/** Returns the Monday Date for the week containing the given date. */
 export function getMondayOfWeek(date: Date): Date {
   const copy = new Date(date.getFullYear(), date.getMonth(), date.getDate());
   const day = copy.getDay();
@@ -30,6 +31,7 @@ export function getMondayOfWeek(date: Date): Date {
   return copy;
 }
 
+/** Returns a new Date offset by the specified number of days. */
 export function addDays(date: Date, days: number): Date {
   const copy = new Date(date.getFullYear(), date.getMonth(), date.getDate());
   copy.setDate(copy.getDate() + days);
