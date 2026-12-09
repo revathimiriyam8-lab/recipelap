@@ -24,6 +24,7 @@ import { formatLocalDate } from '../hooks/useKitchenStore';
 import { RecipeArtwork } from './RecipeArtwork';
 import { downloadTextFile, recipesToCsv } from '../utils/io';
 
+/** Props for the recipe catalog, filtering, and detail workspace. */
 interface RecipesViewProps {
   recipes: Recipe[];
   customCategories: string[];
