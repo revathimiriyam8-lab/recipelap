@@ -269,6 +269,7 @@ export function useKitchenStore() {
     }));
   }, []);
 
+  /** Assigns a recipe to a specific date and meal slot. */
   const assignMealPlan = useCallback(
     (date: string, slot: MealSlot, recipeId: string, servings: number) => {
       setData((prev) => {
