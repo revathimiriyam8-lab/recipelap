@@ -15,6 +15,7 @@ import {
 } from '../utils/units';
 import { calculateRecipeNutrition, findLibraryMatch } from '../utils/nutrition';
 
+/** Props for the interactive recipe scaling and unit conversion calculator. */
 interface CalculatorViewProps {
   recipes: Recipe[];
   ingredients: IngredientLibraryItem[];
