@@ -102,6 +102,7 @@ export const NutritionView: React.FC<NutritionViewProps> = ({
     },
   ];
 
+  // Render daily macro progress, target editor, and recipe comparison
   return (
     <div className="flex-1 flex flex-col w-full divide-y divide-[#E2D9C8]">
       {/* Daily Summary & Target Progress */}
