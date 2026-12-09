@@ -1,3 +1,4 @@
+/** @module RecipesView */
 import React, { useMemo, useState } from 'react';
 import {
   Calculator,
