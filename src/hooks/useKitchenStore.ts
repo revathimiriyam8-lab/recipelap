@@ -14,6 +14,7 @@ import { normalizeIngredientKey, sumCompatibleQuantities } from '../utils/units'
 
 const STORAGE_KEY = 'recipelab_workspace_v1';
 
+/** Formats a Date instance into a local YYYY-MM-DD string. */
 export function formatLocalDate(date: Date): string {
   const y = date.getFullYear();
   const m = String(date.getMonth() + 1).padStart(2, '0');
