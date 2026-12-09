@@ -158,6 +158,7 @@ export const RecipeEditorModal: React.FC<RecipeEditorModalProps> = ({
     onSave(saved);
   };
 
+  // Render modal backdrop and recipe form
   return (
     <div className="fixed inset-0 z-50 bg-[#33261F]/45 flex items-center justify-center p-4 overflow-y-auto no-print">
       <div className="bg-[#FBF8F3] border border-[#E2D9C8] rounded-xl w-full max-w-4xl max-h-[92vh] flex flex-col overflow-hidden">
