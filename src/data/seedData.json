@@ -1,5 +1,6 @@
 {
   "version": 1,
+  "schemaVersion": "1.0.0",
   "customCategories": ["Weeknight Quick", "Mediterranean"],
   "nutritionTargets": {
     "calories": 2100,
