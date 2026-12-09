@@ -136,6 +136,7 @@ export const MealPlannerView: React.FC<MealPlannerViewProps> = ({
   const startOfWeekStr = weekDays[0].dateStr;
   const endOfWeekStr = weekDays[6].dateStr;
 
+  // Render planner toolbar, weekly grid, and template drawers
   return (
     <div className="flex-1 flex flex-col w-full divide-y divide-[#E2D9C8]">
       {/* Planner Toolbar */}
