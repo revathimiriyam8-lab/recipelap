@@ -145,6 +145,7 @@ export default function App() {
     setActiveView('shopping');
   };
 
+  // Render editorial landing page before entering the workspace
   if (showLanding) {
     return (
       <>
