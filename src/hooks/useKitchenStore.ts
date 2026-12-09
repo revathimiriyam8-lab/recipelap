@@ -212,6 +212,7 @@ export function useKitchenStore() {
     });
   }, []);
 
+  /** Removes a recipe and cleans up associated meal plans and history. */
   const deleteRecipe = useCallback((recipeId: string) => {
     setData((prev) => ({
       ...prev,
@@ -221,6 +222,7 @@ export function useKitchenStore() {
     }));
   }, []);
 
+  /** Registers a new custom recipe category if not already present. */
   const addCustomCategory = useCallback((name: string) => {
     const trimmed = name.trim();
     if (!trimmed) return;
