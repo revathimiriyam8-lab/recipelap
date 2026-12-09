@@ -9,6 +9,7 @@ import {
 } from '../types/kitchen';
 import { RecipeArtwork } from './RecipeArtwork';
 
+/** Props for the RecipeLab editorial landing page view. */
 interface LandingPageViewProps {
   recipes: Recipe[];
   ingredients: IngredientLibraryItem[];
